@@ -105,7 +105,7 @@
     "method-override": "2.3.10",
     "mime": "2.2.0",
     "mime-types": "2.1.18",
-    "minimist": "1.2.0",
+    "minimist": "1.2.6",
     "moment": "2.19.3",
     "mongodb": "3.0.4",
     "mongoose": "5.0.0",
