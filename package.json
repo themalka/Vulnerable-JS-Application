@@ -177,7 +177,7 @@
     "type-is": "1.6.16",
     "underscore": "1.8.3",
     "unpipe": "1.0.0",
-    "uuid": "3.2.1",
+    "uuid": "14.0.0",
     "validator": "9.4.1",
     "vary": "1.1.2",
     "vhost": "3.0.2",
